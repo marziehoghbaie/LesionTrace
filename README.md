@@ -6,7 +6,7 @@
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.8+-blue.svg" alt="Python"></a>
   <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-1.13.0-orange.svg" alt="PyTorch"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License"></a>
-  <!-- <a href="https://arxiv.org/abs/XXXX.XXXXX"><img src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-red?logo=arXiv&logoColor=white" alt="arXiv"></a> -->
+  <a href="https://arxiv.org/pdf/2612.15021"><img src="https://img.shields.io/badge/arXiv-2612.15021-red?logo=arXiv&logoColor=white" alt="arXiv"></a> 
 </p>
 
 <p align="center">
